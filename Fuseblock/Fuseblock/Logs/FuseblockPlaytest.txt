@@ -1,0 +1,32 @@
+Fuseblock automatic playtest: fusion test scene
+[1.3s] PASS  frame starts on the stand
+[5.1s] PASS  picked up Wheel rim
+[6.3s] PASS  bare rim on axle is refused and stays in the hand ("This rim needs a tyre before it fits the front axle")
+[7.3s] PASS  Q puts the rim down
+[8.8s] PASS  picked up Tyre
+[9.5s] PASS  ghost shows Tyre at Rim
+[10.2s] PASS  Tyre is fused exactly at Rim, hands empty
+[10.3s] PASS  rim and tyre now count as a wheel
+[10.6s] PASS  picked up Wheel
+[11.8s] PASS  ghost shows Wheel at Front axle
+[12.6s] PASS  Wheel is fused exactly at Front axle, hands empty
+[12.6s] PASS  F detaches the wheel into the hands
+[12.9s] PASS  ghost shows Wheel at Rear axle
+[13.6s] PASS  Wheel is fused exactly at Rear axle, hands empty
+[14.4s] PASS  picked up Wheel rim
+[15.4s] PASS  holding a rim and clicking a loose tyre also makes a wheel
+[16.7s] PASS  second wheel on a filled axle is refused and stays in the hand ("Rear axle already has a wheel")
+[17.0s] PASS  ghost shows Wheel at Front axle
+[17.7s] PASS  Wheel is fused exactly at Front axle, hands empty
+[18.9s] PASS  picked up Reflector
+[20.0s] PASS  ghost shows Reflector at Rear mount
+[20.8s] PASS  Reflector is fused exactly at Rear mount, hands empty
+[21.5s] PASS  picked up Saddle
+[22.5s] PASS  ghost shows Saddle at Seat tube
+[23.2s] PASS  Saddle is fused exactly at Seat tube, hands empty
+[24.3s] PASS  picked up Handlebars
+[25.3s] PASS  ghost shows Handlebars at Handlebar clamp
+[26.1s] PASS  Handlebars is fused exactly at Handlebar clamp, hands empty
+[26.1s] PASS  bicycle is complete
+[26.6s] speed: 856 frames per second on average
+[26.6s] DONE  29 passed, 0 failed

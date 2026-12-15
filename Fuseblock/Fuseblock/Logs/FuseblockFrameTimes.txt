@@ -1,0 +1,11 @@
+frames 101 in 10.0s = 10.1 fps; focused False; screen 1134x773; vsync 0
+Main Thread ms 99.00
+PlayerLoop ms 3.48
+EditorLoop ms 0.00
+Gfx.WaitForPresentOnGfxThread ms 0.00
+Camera.Render ms 0.01
+Physics.Simulate ms 0.44
+BehaviourUpdate ms 0.17
+Inl_UniversalRenderTotal ms 2.11
+WaitForTargetFPS ms 0.00
+Semaphore.WaitForSignal ms 159.70
